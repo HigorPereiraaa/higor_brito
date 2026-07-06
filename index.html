@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Higor Pereira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <!--Menu de navegação, contendo todos os setores do site e facilitando a navegação.-->
+    <header>
+    <div class="header-container">
+        <a href="#" class="logo">Higor<span>.Pereira</span></a>
+        <nav>
+          <ul>
+            <li><a href="#on">Sobre mim</a></li>
+            <li><a href="#training">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contact">Contato</a></li>
+          </ul>
+        </nav>
+    </div>
+</header>
+        <!--Inicio da pag, onde contém minhas informação iniciais, como meu nome, sobre mim e também uma apresentação visual-->
+    <section class="hero" id="on">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="greeting">Olá! eu sou</p>
+                <h1 class="name">Higor Pereira</h1>
+                <h2 class="title">Desenvolvedor Backend</h2>
+                <p>Graduando em Engenharia de Software e desenvolvedor backend em formação. 
+                   Minha trajetória na tecnologia começou cedo, aos 7 anos, quando ganhei meu primeiro notebook. O que começou como curiosidade
+                   de infância logo virou um hobby e, hoje, se transformou no propósito da minha carreira. Busco evolução constante e aprendizado
+                   diário para criar soluções robustas em um dos setores mais vitais da atualidade.</p>
+            </div>
+            <div class="hero-profile">
+                <div class="profile-img-container">
+                    <img src="foto_perfil.png" alt="Foto de Higor Pereira">
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!--seção contendo formação, tecnologias e cursos em andamento-->
+    <section class="education-section" id="training">
+    <div class="education-container"> <!--Container sendo utilizado organizar as seções da pag, transformando em uma codificação limpa e organizada-->
+        <h2 class="education-title">Formação & Conhecimentos</h2>
+        <div class="education-grid">
+            <div class="education-card">
+                <div class="edu-logo-container">
+                    <img src="Engenhariajpg.jpg" alt="Logo Engenharia">
+                </div>
+                <div class="edu-text">
+                    <h3>Graduação</h3>
+                    <h4>Engenharia de Software</h4>
+                    <p class="institution">Uninter</p>
+                    <p class="desc">Iniciei em agosto de 2025 motivado pela minha paixão por tecnologia, buscando ampliar meus conhecimentos e construir uma carreira sólida em uma área que sempre despertou meu interesse.</p>
+                </div>
+            </div>
+
+            <div class="education-card">
+                <div class="edu-logo-container python-bg">
+                    <img src="python.png" alt="Logo Python">
+                </div>
+                <div class="edu-text">
+                    <h3>Especialização</h3>
+                    <h4>Linguagem Python</h4>
+                    <p class="institution">Estudos Ativos</p>
+                    <p class="desc">Desenvolvimento focado em lógica avançada, criação de scripts de automação, manipulação de dados e desenvolvimento de APIs robustas para o ecossistema Backend.</p>
+                </div>
+            </div>
+
+            <div class="education-card">
+                <div class="edu-logo-container">
+                    <img src="linguagem.png" alt="Símbolo Programação">
+                </div>
+                <div class="edu-text">
+                    <h3>Tecnologias</h3>
+                    <h4>Linguagens de Programação</h4>
+                    <p class="institution">Core Competencies</p>
+                    <p class="desc">Domínio em lógica de programação, estruturas de dados, algoritmos e boas práticas de código limpo aplicados em desenvolvimento de software.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--seção portfolio, onde contém meus projetos, como esse foi meu primeiro, decidi colocar um video e comentar sobre-->
+</section>
+<section class="portfolio-section" id="portfolio">
+    <div class="portfolio-container">
+        
+        <h2 class="section-title">Meus Projetos</h2>
+        
+        <div class="project-block">
+            
+            <div class="project-video">
+                <video controls poster="banner.png">
+                    <source src="Portfolio.mp4" type="video/mp4">
+                    Seu navegador não suporta a tag de vídeo.
+                </video>
+
+                </div>
+
+            <div class="project-info">
+                <h3>Portfólio Pessoal Interativo</h3>
+                <p>Este projeto foi desenvolvido com o objetivo de centralizar minha trajetória acadêmica e profissional de forma moderna, limpa e responsiva.</p>
+                <p>A interface foi construída do zero, aplicando conceitos avançados de CSS como Flexbox para o alinhamento de componentes, transformações 3D dinâmicas para interações visuais e técnicas de responsividade para garantir uma experiência perfeita em computadores, tablets e celulares.</p>
+                
+                <div class="tech-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--Formulário de contato com validação em JavaScript e mensagem de sucesso após o envio.-->
+</section>
+<div class="contact-form-box" id="contact">
+    <h3>Gostou do meu projeto?</h3>
+    <p>Deixe suas informações e entre em contato comigo!</p>
+    
+    <form id="recruiter-form" class="recruiter-form"> 
+        <div class="form-group">
+            <label for="name">Nome completo</label>
+            <input type="text" id="name" placeholder="Digite seu nome ou empresa" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">E-mail de contato</label> 
+            <input type="email" id="email" placeholder="seuemail@empresa.com" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Telefone / WhatsApp</label>
+            <input type="tel" id="phone" placeholder="(00) 99999-9999" required>
+        </div>
+        
+        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+    </form>
+
+    <div id="success-message" class="success-alert"> 
+        <div class="success-icon">✓</div>
+        <h4>Mensagem enviada com sucesso!</h4>
+        <p>Obrigado pelo contato, Higor Pereira responderá em breve.</p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
